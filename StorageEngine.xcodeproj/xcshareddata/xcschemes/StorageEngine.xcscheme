@@ -15,8 +15,37 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
+               BlueprintIdentifier = "25B2E48F3032A763001D0BBC"
+               BuildableName = "PreRelational.framework"
+               BlueprintName = "StorageEngineCore"
+               ReferencedContainer = "container:StorageEngine.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "YES"
+            buildForProfiling = "YES"
+            buildForArchiving = "YES"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "25B2E49C3032A768001D0BBC"
+               BuildableName = "Relational.framework"
+               BlueprintName = "StorageKit"
+               ReferencedContainer = "container:StorageEngine.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "YES"
+            buildForProfiling = "YES"
+            buildForArchiving = "YES"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
                BlueprintIdentifier = "254EC181303293190091DABA"
                BuildableName = "PreRelationalDemo"
+               BlueprintName = "StorageEngine"
                ReferencedContainer = "container:StorageEngine.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
@@ -27,7 +56,13 @@
       selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
       shouldUseLaunchSchemeArgsEnv = "YES"
-      shouldAutocreateTestPlan = "YES">
+      shouldAutocreateTestPlan = "NO">
+      <TestPlans>
+         <TestPlanReference
+            reference = "container:StorageEngine.xctestplan"
+            default = "YES">
+         </TestPlanReference>
+      </TestPlans>
    </TestAction>
    <LaunchAction
       buildConfiguration = "Debug"
@@ -47,6 +82,7 @@
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "254EC181303293190091DABA"
             BuildableName = "PreRelationalDemo"
+            BlueprintName = "StorageEngine"
             ReferencedContainer = "container:StorageEngine.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
@@ -63,6 +99,7 @@
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "254EC181303293190091DABA"
             BuildableName = "PreRelationalDemo"
+            BlueprintName = "StorageEngine"
             ReferencedContainer = "container:StorageEngine.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>

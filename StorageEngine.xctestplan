@@ -1,0 +1,41 @@
+{
+  "configurations" : [
+    {
+      "id" : "F2A07725-AD26-47E9-B654-E24370F6FE1D",
+      "name" : "Configuration 1",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "codeCoverage" : false
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:StorageEngine.xcodeproj",
+        "identifier" : "25B2E4E53032B0A7001D0BBC",
+        "name" : "PreRelationalTests"
+      }
+    },
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:StorageEngine.xcodeproj",
+        "identifier" : "25B2E4BC3032AB59001D0BBC",
+        "name" : "AfterRelationalTests"
+      }
+    },
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:StorageEngine.xcodeproj",
+        "identifier" : "25B2E50E3032B959001D0BBC",
+        "name" : "Expo"
+      }
+    }
+  ],
+  "version" : 1
+}

@@ -1,12 +1,12 @@
 import Foundation
 
-public enum ColumnType: Equatable
+public enum ColumnType: Equatable, Sendable
 {
     case integer
     case text
 }
 
-public struct Column: Equatable
+public struct Column: Equatable, Sendable
 {
     public let name: String
     public let type: ColumnType
@@ -18,7 +18,7 @@ public struct Column: Equatable
     }
 }
 
-public struct Schema: Equatable
+public struct Schema: Equatable, Sendable
 {
     public let columns: [Column]
 
@@ -38,7 +38,7 @@ public struct Schema: Equatable
     }
 }
 
-public enum Value: Equatable
+public enum Value: Equatable, Sendable
 {
     case integer(Int32)
     case text(String)
@@ -53,7 +53,7 @@ public enum Value: Equatable
     }
 }
 
-public struct Row: Equatable
+public struct Row: Equatable, Sendable
 {
     public let schema: Schema
     public let values: [Value]
